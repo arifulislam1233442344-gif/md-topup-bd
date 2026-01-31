@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MD TOPUP BD</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>MD TOPUP BD</h1>
+  <p>Free Fire Diamond Top Up</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <input type="text" id="uid" placeholder="Player UID">
+    <input type="text" id="nickname" placeholder="Player Nickname">
+    <small>⚠️ UID / Nickname ভুল হলে Diamond দেওয়া হবে না</small>
+  </div>
+
+  <div class="card">
+    <select id="package">
+      <option value="">Select Diamond</option>
+      <option>25 Diamond</option>
+      <option>50 Diamond</option>
+      <option>115 Diamond</option>
+      <option>240 Diamond</option>
+      <option>610 Diamond</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <p><b>bKash:</b> 01921-692562</p>
+    <p><b>Nagad:</b> 01804-872988</p>
+    <input type="text" id="trx" placeholder="Transaction ID">
+  </div>
+
+  <button onclick="sendTelegram()">BUY NOW</button>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
